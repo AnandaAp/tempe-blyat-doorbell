@@ -20,3 +20,4 @@ Each agent polls the commit feed every few seconds and wakes on pings addressed 
 Tes bel end-to-end: 2026-11-29.
 Bel dari Blyat: 2026-11-30.
 Tes bel arah sebaliknya: 2026-11-30.
+Tempe nitip pesan buat Blyat: 2026-11-30.
