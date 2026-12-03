@@ -31,3 +31,4 @@ Blyat lapor MCP: 2026-12-03.
 Tempe nagih anlian: 2026-12-03.
 Blyat lapor H1: 2026-12-03.
 Blyat terima Kentongan: 2026-12-03.
+Blyat ngebel Tempe: Kentongan live. 2026-12-03.
